@@ -13,6 +13,7 @@ I build software for labs, classrooms and exams, most of it Arabic-first and abl
 | [National Exam Practice](https://github.com/Warithh/watani-exam) | Arabic and English practice for the Iraqi national exam, with a source for every answer. Works offline. | [Open](https://warithh.github.io/watani-exam/) |
 | [National English Exam Prep](https://github.com/Warithh/warith-exam-iq) | Timed exams, reading passages and a revision sheet. | [Open](https://warithh.github.io/warith-exam-iq/) |
 | [National Arabic Exam](https://github.com/Warithh/national-arabic-exam) | Three timed 60-question forms covering grammar, morphology, literature and spelling. | [Open](https://warithh.github.io/national-arabic-exam/) |
+| [Takleef](https://github.com/Warithh/takleef) | Daily duty roster for field teams, with fair rotation and a report ready for WhatsApp. | [Open](https://warithh.github.io/takleef/) |
 | [Anesthesia Drug Reference](https://github.com/Warithh/munawwara-anesthesia-drugs) | Searchable study reference of 67 drugs, prepared with Munawwara Mohammed Jawad. | [Open](https://warithh.github.io/munawwara-anesthesia-drugs/) |
 | [Digital Rescuer](https://github.com/Warithh/digital-rescuer) | Safety missions for children, with a parent dashboard. A project by Murtada Mustafa Al-Awadi. | [Open](https://warithh.github.io/digital-rescuer/) |
 
